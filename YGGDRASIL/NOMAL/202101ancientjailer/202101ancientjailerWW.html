@@ -1,0 +1,697 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>看守ソロチャレンジ</title><style>
+body{margin:0;font:15px/1.6 Meiryo,"Yu Gothic",sans-serif;color:#111;background:white} aside{position:fixed;top:0;left:0;width:225px;max-height:96vh;overflow:auto;border:1px solid #999;border-radius:0 0 8px 8px;padding:0 8px 8px;box-sizing:border-box;font-size:14px} aside h2{background:#999;color:white;text-align:center;font-size:16px;margin:0 -8px 5px} label{cursor:pointer} aside label{display:block} main{margin-left:250px;padding:0 14px 30px} nav{position:sticky;top:0;background:white;padding:8px 0;display:flex;flex-wrap:wrap;gap:16px;border-bottom:1px solid #ddd} article{padding:3px 0;overflow-wrap:anywhere} article[data-tab="見学"],article[data-tab="雑談"]{background:#eff9fc;margin-left:10%;padding:3px 8px;font-size:15px} article[data-tab="情報"],article[data-tab="リモ"]{background:#f4f4f4;margin-left:10%;padding:3px 8px;font-size:14px} small{color:#777;font-size:11px;margin-right:8px} [hidden]{display:none!important} @media(max-width:650px){aside{position:static;width:auto;max-height:180px}main{margin:0;padding:0 8px}article[data-tab]{margin-left:0}}
+</style></head><body><aside><h2>発言者別フィルター</h2><button type="button" id="all">全選択</button> <button type="button" id="none">全解除</button>
+<label><input type="checkbox" data-person="0" checked>チヒロ</label>
+<label><input type="checkbox" data-person="1" checked>プレイヤー</label>
+<label><input type="checkbox" data-person="2" checked>ウルフ</label>
+<label><input type="checkbox" data-person="3" checked>T</label>
+<label><input type="checkbox" data-person="4" checked>はむぱん</label>
+<label><input type="checkbox" data-person="5" checked>見学少女</label>
+<label><input type="checkbox" data-person="6" checked>ウイルス</label>
+<label><input type="checkbox" data-person="8" checked>猫</label>
+<label><input type="checkbox" data-person="10" checked>チヒロ＠GM</label>
+<label><input type="checkbox" data-person="11" checked>あさづけ</label>
+<label><input type="checkbox" data-person="12" checked>旧き看守</label>
+<label><input type="checkbox" data-person="13" checked>民衆（タマのクリーチャー）</label>
+<label><input type="checkbox" data-person="14" checked>民衆（デスのクリーチャー）</label>
+<label><input type="checkbox" data-person="16" checked>民衆（タマのクリーチャー）_2</label>
+<label><input type="checkbox" data-person="18" checked>民衆（デスのクリーチャー）_2</label>
+<label><input type="checkbox" data-person="19" checked>旧き看守_2</label>
+<label><input type="checkbox" data-person="20" checked>民衆（タマのクリーチャー）_3</label>
+<label><input type="checkbox" data-person="bcdice" checked>BCDice</label>
+</aside><main><nav>
+<label><input type="checkbox" data-channel="会場" checked>[会場]</label>
+<label><input type="checkbox" data-channel="見学" checked>[見学]</label>
+<label><input type="checkbox" data-channel="雑談" checked>[雑談]</label>
+<label><input type="checkbox" data-channel="情報" checked>[情報]</label>
+<label><input type="checkbox" data-channel="リモ" checked>[リモ]</label>
+</nav><h1 style="font-size:22px">看守ソロチャレンジ</h1><p style="font-size:12px;color:#666">元ログ5種を時刻順に統合。同一分内のタブ間の順序は推定。</p>
+<article data-tab="雑談" data-speaker="0"><small>20:59 [雑談]</small><span style="color:#000000"><b>チヒロ</b>：ヤベミスった</span></article>
+<article data-tab="雑談" data-speaker="0"><small>21:04 [雑談]</small><span style="color:#000000"><b>チヒロ</b>：そういやテンプレとかあったなと思って<br>何も考えずにテンプレぶち込んでコマとか一瞬消滅してましたが、復旧しました</span></article>
+<article data-tab="雑談" data-speaker="0"><small>21:04 [雑談]</small><span style="color:#000000"><b>チヒロ</b>：見学席の発言消えちゃった！！！　ごめんなさい！！！！！！</span></article>
+<article data-tab="雑談" data-speaker="1"><small>21:04 [雑談]</small><span style="color:#000000"><b>プレイヤー</b>：SPEは猫が瞑想でウイルスが逆転です</span></article>
+<article data-tab="雑談" data-speaker="1"><small>21:04 [雑談]</small><span style="color:#000000"><b>プレイヤー</b>：たぶんキャラシ通りのはず</span></article>
+<article data-tab="情報" data-speaker="1"><small>21:05 [情報]</small><span style="color:#000000"><b>プレイヤー</b>：&gt;&gt; 6825<br>看守模擬するなら、<br>看守の仕様をどの版にしましょうかね<br>・初版(ウルカゲラバ)：<br>・第二版(はむづけモーニ)：初期因子-4 (0)、応用技追加、因子消費2d、ブースト制限-1 (2)<br>・第三版(キリSAVOスマT)：抵抗-5 (4)、SPE防衛本能→奇跡、因子消費1d+2、HP+30(4人仕様)、再行動(4人仕様)<br>・第四版(仮)：抵抗+2 (6)、カルマ影の者→抗体、オートをセミオートに<br><br>模擬仕様(仮)：準備ラウンド依存で看守増加</span></article>
+<article data-tab="情報" data-speaker="0"><small>21:06 [情報]</small><span style="color:#000000"><b>チヒロ</b>：とりあえず初期版で用意しています</span></article>
+<article data-tab="情報" data-speaker="1"><small>21:06 [情報]</small><span style="color:#000000"><b>プレイヤー</b>：因子がマイナス突っ込まないのであれば行動させない限り事実上の難易度が変わらない気がするのでインフェルノでお願いします</span></article>
+<article data-tab="情報" data-speaker="1"><small>21:07 [情報]</small><span style="color:#000000"><b>プレイヤー</b>：よく見たらたぶん第三版のが強いなこれ……</span></article>
+<article data-tab="情報" data-speaker="1"><small>21:07 [情報]</small><span style="color:#000000"><b>プレイヤー</b>：余裕があったら2周するか</span></article>
+<article data-tab="情報" data-speaker="0"><small>21:09 [情報]</small><span style="color:#000000"><b>チヒロ</b>：では初期版から「魂の餓え」をオミット、再行動を追加、セミオート技を追加します</span></article>
+<article data-tab="情報" data-speaker="2"><small>21:09 [情報]</small><span style="color:#000000"><b>ウルフ</b>：オートってなんでしたっけ</span></article>
+<article data-tab="情報" data-speaker="2"><small>21:09 [情報]</small><span style="color:#000000"><b>ウルフ</b>：ヒットオートとかだっけか</span></article>
+<article data-tab="見学" data-speaker="3"><small>21:10 [見学]</small><span style="color:#000000"><b>T</b>：がんばえ</span></article>
+<article data-tab="見学" data-speaker="4"><small>21:10 [見学]</small><span style="color:#000000"><b>はむぱん</b>：恐怖</span></article>
+<article data-tab="見学" data-speaker="4"><small>21:10 [見学]</small><span style="color:#000000"><b>はむぱん</b>：ダイスの強さはインフェルノですか？</span></article>
+<article data-tab="見学" data-speaker="5"><small>21:10 [見学]</small><span style="color:#000000"><b>見学少女</b>：がんばるのですよ…さしみ</span></article>
+<article data-tab="情報" data-speaker="0"><small>21:10 [情報]</small><span style="color:#000000"><b>チヒロ</b>：ヒットリ制止です</span></article>
+<article data-tab="情報" data-speaker="2"><small>21:10 [情報]</small><span style="color:#000000"><b>ウルフ</b>：まぁ何とかなるか……なるやろ……</span></article>
+<article data-tab="情報" data-speaker="0"><small>21:10 [情報]</small><span style="color:#000000"><b>チヒロ</b>：一応HP半分の条件は残しておきます</span></article>
+<article data-tab="情報" data-speaker="2"><small>21:10 [情報]</small><span style="color:#000000"><b>ウルフ</b>：言うほどなんとかなるか？？？</span></article>
+<article data-tab="情報" data-speaker="2"><small>21:10 [情報]</small><span style="color:#000000"><b>ウルフ</b>：なるやろ……</span></article>
+<article data-tab="情報" data-speaker="2"><small>21:10 [情報]</small><span style="color:#000000"><b>ウルフ</b>：なるか？</span></article>
+<article data-tab="見学" data-speaker="1"><small>21:11 [見学]</small><span style="color:#000000"><b>プレイヤー</b>：自問自答が長い</span></article>
+<article data-tab="見学" data-speaker="2"><small>21:11 [見学]</small><span style="color:#000000"><b>ウルフ</b>：正直運要素殺し切れてないので出目回されたらどうにもならない</span></article>
+<article data-tab="見学" data-speaker="2"><small>21:11 [見学]</small><span style="color:#000000"><b>ウルフ</b>：チヒロボス、まず土台に乗るためにデータ詰める必要があってデータ詰めた上で今度は運ゲーが始まる</span></article>
+<article data-tab="情報" data-speaker="0"><small>21:11 [情報]</small><span style="color:#000000"><b>チヒロ</b>：看守の倍差データ公開してたっけ…？</span></article>
+<article data-tab="情報" data-speaker="0"><small>21:12 [情報]</small><span style="color:#000000"><b>チヒロ</b>：まぁチラチラ見せてはいるか　どうせ分かった上での模擬だし、倍差データのせとこ</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:14 [会場]</small><span style="color:#000000"><b>ウイルス</b>：cond 『……は、はいど～も～！』</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>21:14 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : (COND) → HP8[2,6] 、 PP6[4,2]</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:14 [会場]</small><span style="color:#000000"><b>猫</b>：cond （やたら胸を張ってのそのそ出てくる）</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>21:14 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (COND) → HP4[2,2] 、 PP8[4,4]</span></article>
+<article data-tab="情報" data-speaker="0"><small>21:14 [情報]</small><span style="color:#000000"><b>チヒロ</b>：旧き看守　基礎Pt.6<br>HP:80　PP:44　暴走率:39%　因子D:4D<br>防御力:3　精神抵抗:9　行動値:7<br>SS:17+1d6　命中:10+1d6　回避:14+1d6<br>SPE:防衛本能2/2　カルマ:影の者2/2 活性：回復型<br><br>NPC・ボス特性:<br>気絶無効、操作無効、技能・解除判定+3、因子D+4<br>HP+1～100、再行動<br>吸魂鬼、注意散漫、贄喰らい、赦されぬ魂<br><br>ディメンター・キス　アンノウン<br>発動スペック:4　能力精度:12<br>精神力・生命力を砕き、奪い取る</span></article>
+<article data-tab="情報" data-speaker="0"><small>21:14 [情報]</small><span style="color:#000000"><b>チヒロ</b>：オリジナル特性<br>吸魂鬼：【ディメンター・キス】を使用した場合、HPを回復する代わりに「与えたダメージ/6」個の因子Ｄを獲得する（最低1個)<br><br>注意散漫：このキャラクターはAE【コンセントレイション】をLv5まで、AE【ブースト】をLv2までしか使用できない。<br>このキャラクターは因子をマイナスになるよう消費することができない。<br><br>贄喰らい：このキャラクターが精神発動による攻撃を行う場合、敏捷対抗または偶奇判定に成功すれば【AEカバーリング】、【AE守護】を宣言することができる。<br><br>赦されぬ魂：このキャラクターの攻撃によって他のキャラクターが完全に死亡した場合、<br>次ラウンドエンドフェイズに「旧き看守」が参戦する</span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[+8]＞[ウイルス 8&gt;16] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP最大値]変更[+8]＞[ウイルス 8&gt;16] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+6]＞[ウイルス 22&gt;28] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP最大値]変更[+6]＞[ウイルス 22&gt;28] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[+6]＞[ウイルス 19&gt;25] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[+4]＞[猫 3&gt;7] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP最大値]変更[+4]＞[猫 3&gt;7] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+8]＞[猫 31&gt;39] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP最大値]変更[+8]＞[猫 31&gt;39] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:16 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[+8]＞[猫 25&gt;33] </span></article>
+<article data-tab="会場" data-speaker="0"><small>21:17 [会場]</small><span style="color:#000000"><b>チヒロ</b>：開始前SCは6d6です</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:18 [会場]</small><span style="color:#000000"><b>ウイルス</b>：6d6 『【猫とウイルス】ですっ。きょ、今日は俺さんたちでねっ、2人で漫才やっていきたいなっと思うんですけどもっ……』</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>21:18 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : (6D6) → 15[1,1,2,5,3,3] → 15</span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:18 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[+15]＞[ウイルス 25&gt;40] </span></article>
+<article data-tab="会場" data-speaker="8"><small>21:19 [会場]</small><span style="color:#000000"><b>猫</b>：6d6 「皆さん……タマちゃんのココ、空いてますよ♥」</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>21:19 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (6D6) → 22[4,2,3,2,6,5] → 22</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:20 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『う、埋まったらその時が最期なので埋まらない方が社会の為かなと思いますけども……』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:20 [会場]</small><span style="color:#000000"><b>猫</b>：1d6 50活性</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>21:20 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (1D6) → 3</span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:20 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+22]＞[猫 33&gt;55] </span></article>
+<article data-tab="会場" data-speaker="8"><small>21:21 [会場]</small><span style="color:#000000"><b>猫</b>：ra50</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>21:21 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (RA50) 暴走Lv.1(6) → 自制【暴走なし】</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:21 [会場]</small><span style="color:#000000"><b>猫</b>：「ところでデスチャン……」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:21 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『な……なんですかタマチャン』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:22 [会場]</small><span style="color:#000000"><b>猫</b>：「こないだ事件があったじゃないですか」</span></article>
+<article data-tab="見学" data-speaker="5"><small>21:22 [見学]</small><span style="color:#000000"><b>見学少女</b>：がんばって～！(うちわﾌﾞﾝﾌﾞﾝ)</span></article>
+<article data-tab="見学" data-speaker="10"><small>21:22 [見学]</small><span style="color:#000000"><b>チヒロ＠GM</b>：設計時の私（行動回数、PCの人数未満なんだから囲んで棒で叩けば勝てるのでは…？）</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:23 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『あぁ……体制側の連中が飼ってた実験動物が復活して収容違反したってやつだろ……あれ怖かったよな……』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:23 [会場]</small><span style="color:#000000"><b>猫</b>：「あれね、タマチャンたちだったら鎮圧できたと思うの！」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:23 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『えぇ……（困惑）』</span></article>
+<article data-tab="見学" data-speaker="4"><small>21:23 [見学]</small><span style="color:#000000"><b>はむぱん</b>：？？？？？？</span></article>
+<article data-tab="見学" data-speaker="4"><small>21:23 [見学]</small><span style="color:#000000"><b>はむぱん</b>：行動する度に誰か死ぬけど復活Bを毎回すればいずれ勝てるな！！</span></article>
+<article data-tab="雑談" data-speaker="10"><small>21:23 [雑談]</small><span style="color:#000000"><b>チヒロ＠GM</b>：準備ができたようなので、話の流れで初めて行きます</span></article>
+<article data-tab="見学" data-speaker="1"><small>21:24 [見学]</small><span style="color:#000000"><b>プレイヤー</b>：一体どういうPCが群れで来ると想定してたんですか？ガチガチのガチしか居ない想定ですか？？</span></article>
+<article data-tab="雑談" data-speaker="10"><small>21:24 [雑談]</small><span style="color:#000000"><b>チヒロ＠GM</b>：漫才のいいかんじのところで　アラーム鳴らしますね</span></article>
+<article data-tab="見学" data-speaker="10"><small>21:25 [見学]</small><span style="color:#000000"><b>チヒロ＠GM</b>：命中を確保してある程度威力がある能力者　ですかねぇ</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:26 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：そんなあなた達の漫談があったからなのか、突如としてサイレンが鳴り響きます</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:26 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『口で言うのは簡単だけど、具体的にどうすんだよ……』</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:27 [会場]</small><span style="color:#ff0000"><b>チヒロ＠GM</b>：「非常事態、非常事態！<br><br>旧き看守の一体が解き放たれた！<br><br>該当エリアは封鎖される、住民は急ぎ避難せよ！<br><br>繰り返す、該当エリアは封鎖される！ 住民は一刻も早く避難せよ！」</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:27 [会場]</small><span style="color:#000000"><b>猫</b>：「任せて！！　タマチャン、こー見えてもね、プロだから！」</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:27 [会場]</small><span style="color:#000000"><b>猫</b>：「うまいこと撃退してやりますよ。というわけでちょっと付き合って！」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:27 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『しょ、しょうがねぇなぁ……じゃあ看守役は俺がやるわけ？』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:27 [会場]</small><span style="color:#000000"><b>猫</b>：「それはねー」　といったところでサイレンが鳴りました</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:27 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『………………』</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:27 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『…………え？　何今の？？』</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:28 [会場]</small><span style="color:#ff0000"><b>チヒロ＠GM</b>：貴方たちは外へ避難しようとしたのかもしれないし、<br>あえて避難しなかったのかもしれない。<br><br>しかし、どちらにせよ封鎖シャッターが閉じられ、<br>そして不安げに辺りを見渡す周囲の者たちは一か所を見つめ、恐怖に顔をひきつらせた<br>死より恐ろしい者が　今　そこにいる</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:29 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：『旧き看守』が現れました＠</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:29 [会場]</small><span style="color:#000000"><b>猫</b>：「今日は特別にゲストに来てもらってるんでね」</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:29 [会場]</small><span style="color:#000000"><b>猫</b>：「この人たちと一緒に漫才していこっかなと思うんですけども！」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:29 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『ま……ま……まさか……』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:29 [会場]</small><span style="color:#000000"><b>猫</b>：「はーいどんどんぱふぱふー！　看守ちゃんご本人でーっす！」</span></article>
+<article data-tab="見学" data-speaker="1"><small>21:29 [見学]</small><span style="color:#000000"><b>プレイヤー</b>：命中をどれくらい確保してどれくらい威力を欲すればこれらに勝てるんだ…</span></article>
+<article data-tab="雑談" data-speaker="10"><small>21:29 [雑談]</small><span style="color:#000000"><b>チヒロ＠GM</b>：（ログ出すときはサイレン後ろに置きます</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:30 [会場]</small><span style="color:#000000"><b>猫</b>：（撮影機材のドローンを看守の方角に向ける）</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:30 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『ひぃぃぃぃぃぃぃ！？！？！？！？』</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:30 [会場]</small><span style="color:#000000"><b>ウイルス</b>：タマチャンの陰に隠れてぷるぷるぷるおやんします</span></article>
+<article data-tab="見学" data-speaker="11"><small>21:30 [見学]</small><span style="color:#000000"><b>あさづけ</b>：がんばえ～　エザキも応援しているといっています</span></article>
+<article data-tab="見学" data-speaker="4"><small>21:30 [見学]</small><span style="color:#000000"><b>はむぱん</b>：恐怖で震える</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:31 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『ななななな……おどどどどどどど、どうしているんだよ！！！！　ご本人登場！　じゃねーよ！』</span></article>
+<article data-tab="見学" data-speaker="11"><small>21:32 [見学]</small><span style="color:#000000"><b>あさづけ</b>：死神も看守も似たようなもんだろ（暴言）</span></article>
+<article data-tab="会場" data-speaker="12"><small>21:33 [会場]</small><span style="color:#000000"><b>旧き看守</b>：看守は何ごとか話している囚人たちに目を向けた＠</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:33 [会場]</small><span style="color:#000000"><b>猫</b>：「実は例の事件後、看守のデータがまだ残ってたらしくてぇ～。うまいこと調整すればヘイズルーンの闘士とか、うちのり～さるうぇぽんに使えるんじゃないかなーって上の人が判断したみたい」</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:34 [会場]</small><span style="color:#000000"><b>猫</b>：「というわけで今回は戦闘データを取るために実地テストになります。デスチャンがんば♥」<br>「なんか目的があってこの辺のエリアに対するテロも兼ねてるらしいけどその辺はクリアランス足りなくて教えてくれなかった～」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:35 [会場]</small><span style="color:#000000"><b>ウイルス</b>：「頑張れじゃないが？！？！！？！？　逃げるしかないだろこんなのぉ！？」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:35 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『というかお前も手伝えよ！！！！』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:35 [会場]</small><span style="color:#000000"><b>猫</b>：「もちろん手伝いますよ。さっき漫才で言った言葉に嘘偽りはありにゃせんぞ～」</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:36 [会場]</small><span style="color:#000000"><b>猫</b>：「まぁ戦闘員じゃなくてトレーナーとしてだけどね」</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:36 [会場]</small><span style="color:#000000"><b>猫</b>：「というわけでデスチャン、いけ！　10万ボルトだー！」　えいえいおー＠</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:36 [会場]</small><span style="color:#000000"><b>ウイルス</b>：「チクショー！！！　もうやだスヴァルトアルフーー！！！！！」＠</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:37 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：では準備ラウンド1R目</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:38 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：そういや、看守一体にしてますが、二体に増やしときますか？</span></article>
+<article data-tab="会場" data-speaker="2"><small>21:38 [会場]</small><span style="color:#000000"><b>ウルフ</b>：あらかじめ宣言しておこう。臨戦ラウンドは３Rいただきます</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:38 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：承知しました　周囲の人間を食い散らかして二体目が生えます</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:38 [会場]</small><span style="color:#000000"><b>ウイルス</b>：「増えてるじゃん！　もうやだ～～～！」</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:38 [会場]</small><span style="color:#000000"><b>猫</b>：「増殖ありきのモンスターだから増えないと性能テストにならないし……」</span></article>
+<article data-tab="見学" data-speaker="4"><small>21:38 [見学]</small><span style="color:#000000"><b>はむぱん</b>：うわ</span></article>
+<article data-tab="見学" data-speaker="5"><small>21:39 [見学]</small><span style="color:#000000"><b>見学少女</b>：人間ちゅうちゅう</span></article>
+<article data-tab="見学" data-speaker="11"><small>21:39 [見学]</small><span style="color:#000000"><b>あさづけ</b>：刺激されるトラウマ</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:40 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：性能据え置き、どっちも再行動持ちだぞ震えろ</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:41 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：（反応高めで再行動持ちが二体って、どう考えても卓で許されるスペックしてないなこいつ…）</span></article>
+<article data-tab="会場" data-speaker="10"><small>21:41 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：とりあえず宣言それぞれどうぞ</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:41 [会場]</small><span style="color:#000000"><b>ウイルス</b>：応用技《死を運ぶもの》　創造９</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:41 [会場]</small><span style="color:#000000"><b>ウイルス</b>：死力1</span></article>
+<article data-tab="見学" data-speaker="1"><small>21:41 [見学]</small><span style="color:#000000"><b>プレイヤー</b>：それをお出ししようとしてたんだよおめーは！！！</span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:41 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[-9]＞[ウイルス 28&gt;19] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:41 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[+9]＞[ウイルス 40&gt;49] </span></article>
+<article data-tab="会場" data-speaker="6"><small>21:42 [会場]</small><span style="color:#000000"><b>ウイルス</b>：1d6 50活性</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>21:42 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : (1D6) → 5</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:42 [会場]</small><span style="color:#000000"><b>ウイルス</b>：ra50</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>21:42 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : (RA50) 暴走Lv.1(4) → 自制【暴走なし】</span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:42 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[-2]＞[ウイルス 16&gt;14] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:42 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+1]＞[ウイルス 19&gt;20] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:42 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[+1]＞[ウイルス 49&gt;50] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:42 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[+5]＞[ウイルス 14&gt;16(最大)] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>21:42 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+5]＞[ウイルス 20&gt;25] </span></article>
+<article data-tab="会場" data-speaker="8"><small>21:43 [会場]</small><span style="color:#000000"><b>猫</b>：応用技《メモ》　9創造　死力1</span></article>
+<article data-tab="見学" data-speaker="3"><small>21:43 [見学]</small><span style="color:#000000"><b>T</b>：（増やさないよう駆けつければいいのでは？？）</span></article>
+<article data-tab="見学" data-speaker="10"><small>21:44 [見学]</small><span style="color:#000000"><b>チヒロ＠GM</b>：（増やさないよう行動することが前提なので…）</span></article>
+<article data-tab="見学" data-speaker="4"><small>21:44 [見学]</small><span style="color:#000000"><b>はむぱん</b>：脳内当てクイズじゃん…</span></article>
+<article data-tab="見学" data-speaker="3"><small>21:44 [見学]</small><span style="color:#000000"><b>T</b>：駆けつけなかった方が悪い！GMに罪なし！！駆けつけなかったらそれはそれで面白くなった！PLに罪なし！！</span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:44 [リモ]</small><span style="color:#000000"><b>猫</b>：[HP現在値]変更[-2]＞[猫 7&gt;5] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:44 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[+10]＞[猫 39&gt;49] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:44 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-9]＞[猫 39&gt;30] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:44 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[+1]＞[猫 30&gt;31] </span></article>
+<article data-tab="会場" data-speaker="8"><small>21:45 [会場]</small><span style="color:#000000"><b>猫</b>：1d6 60活性</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>21:45 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (1D6) → 6</span></article>
+<article data-tab="見学" data-speaker="1"><small>21:45 [見学]</small><span style="color:#000000"><b>プレイヤー</b>：そうだとして銀行に現れたら…ねぇ</span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:45 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+10]＞[猫 55&gt;65] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:45 [リモ]</small><span style="color:#000000"><b>猫</b>：[HP現在値]変更[+6]＞[猫 5&gt;7(最大)] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:45 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[+6]＞[猫 31&gt;37] </span></article>
+<article data-tab="会場" data-speaker="10"><small>21:46 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：お、すごい</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:46 [会場]</small><span style="color:#000000"><b>猫</b>：今6出てもそうですか……としかならない</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:46 [会場]</small><span style="color:#000000"><b>猫</b>：そうだな……まず瞑想</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:46 [会場]</small><span style="color:#000000"><b>猫</b>：9+1d6</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>21:46 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (9+1D6) → 9+3[3] → 12</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:46 [会場]</small><span style="color:#000000"><b>猫</b>：hm</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:46 [会場]</small><span style="color:#000000"><b>猫</b>：これはこれで良いのかも</span></article>
+<article data-tab="見学" data-speaker="3"><small>21:46 [見学]</small><span style="color:#000000"><b>T</b>：ジャマーは罪（結論）</span></article>
+<article data-tab="見学" data-speaker="10"><small>21:46 [見学]</small><span style="color:#000000"><b>チヒロ＠GM</b>：銀行は初期スポーンから外すべきではあった</span></article>
+<article data-tab="リモ" data-speaker="8"><small>21:46 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[-12]＞[猫 65&gt;53] </span></article>
+<article data-tab="会場" data-speaker="8"><small>21:47 [会場]</small><span style="color:#000000"><b>猫</b>：「というわけでまずは奴を倒すには人手が必要！」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:48 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『人手ったって今ここには俺さんたち2人しか……』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:48 [会場]</small><span style="color:#000000"><b>猫</b>：「死体がいっぱいあるやん」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:48 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『え』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:48 [会場]</small><span style="color:#000000"><b>猫</b>：「生存者もいっぱいおるやん」</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:49 [会場]</small><span style="color:#000000"><b>猫</b>：「というわけで勝利の鉄則その１……使えるものは何でも使いましょう」</span></article>
+<article data-tab="会場" data-speaker="13"><small>21:50 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：ウイルスに感染した一般市民がホームセンターからぞろぞろ出てきます</span></article>
+<article data-tab="会場" data-speaker="12"><small>21:51 [会場]</small><span style="color:#000000"><b>旧き看守</b>：PCの準備中、逃げる相手を優先的に手当たり次第に生命力を砕いてます。<br>それで準備が終わるころには二体目が増えてる　という流れ＠</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:51 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『俺さんの能力に勝手に感染させんなー！！』</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:51 [会場]</small><span style="color:#000000"><b>猫</b>：「たぶんタマチャンの能力とデスチャンの能力で脳ミソシェイクされて凄い事になってると思います」</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:51 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『一々解説もすんな悍ましい！！！！！！！』</span></article>
+<article data-tab="会場" data-speaker="2"><small>21:52 [会場]</small><span style="color:#000000"><b>ウルフ</b>：エンドフェイズ！</span></article>
+<article data-tab="会場" data-speaker="12"><small>21:52 [会場]</small><span style="color:#000000"><b>旧き看守</b>：どうぞー</span></article>
+<article data-tab="会場" data-speaker="12"><small>21:53 [会場]</small><span style="color:#000000"><b>旧き看守</b>：看守二体は準備中宣言なしです＠</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:53 [会場]</small><span style="color:#000000"><b>猫</b>：トランスをデスチャンに譲渡します</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:53 [会場]</small><span style="color:#000000"><b>猫</b>：まだリソースは余裕あるか？　宣言なし</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:53 [会場]</small><span style="color:#000000"><b>ウイルス</b>：宣言なし</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:54 [会場]</small><span style="color:#000000"><b>ウイルス</b>：14/20/50％/1d/-9pp</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:54 [会場]</small><span style="color:#000000"><b>猫</b>：5/31/53％/6d6/-9pp</span></article>
+<article data-tab="会場" data-speaker="12"><small>21:55 [会場]</small><span style="color:#000000"><b>旧き看守</b>：ウイルス、PP25じゃないんです？</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:55 [会場]</small><span style="color:#000000"><b>ウイルス</b>：持ち越し因子あるから俺さんも6dだった</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:55 [会場]</small><span style="color:#000000"><b>ウイルス</b>：……あ！　50活性忘れてた！</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:55 [会場]</small><span style="color:#000000"><b>猫</b>：も～オマヌケさん～</span></article>
+<article data-tab="会場" data-speaker="12"><small>21:56 [会場]</small><span style="color:#000000"><b>旧き看守</b>：タマも60活性分抜けてません？</span></article>
+<article data-tab="会場" data-speaker="6"><small>21:56 [会場]</small><span style="color:#000000"><b>ウイルス</b>：えへへ……</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:56 [会場]</small><span style="color:#000000"><b>猫</b>：！！！！！！！！！</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:56 [会場]</small><span style="color:#000000"><b>猫</b>：現場でのお仕事久しぶりだから……</span></article>
+<article data-tab="会場" data-speaker="12"><small>21:57 [会場]</small><span style="color:#000000"><b>旧き看守</b>：進行表ではすでに適用されてるので、そのまま準備Rの2R目</span></article>
+<article data-tab="会場" data-speaker="12"><small>21:58 [会場]</small><span style="color:#000000"><b>旧き看守</b>：イニシアコンセ消費したいなら止めません</span></article>
+<article data-tab="会場" data-speaker="8"><small>21:59 [会場]</small><span style="color:#000000"><b>猫</b>：コンセとか特になしで～</span></article>
+<article data-tab="会場" data-speaker="12"><small>22:00 [会場]</small><span style="color:#000000"><b>旧き看守</b>：行動どうぞ</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:00 [会場]</small><span style="color:#000000"><b>猫</b>：同じく《メモ》創造9　死力1</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:01 [会場]</small><span style="color:#000000"><b>猫</b>：1d6 60活性</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>22:01 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (1D6) → 1</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:01 [リモ]</small><span style="color:#000000"><b>猫</b>：[HP現在値]変更[-2]＞[猫 7&gt;5] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:01 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[+8]＞[猫 37&gt;39(最大)] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:01 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-8]＞[猫 39&gt;31] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:01 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-8]＞[猫 31&gt;23] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:02 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+10]＞[猫 53&gt;63] </span></article>
+<article data-tab="会場" data-speaker="8"><small>22:04 [会場]</small><span style="color:#000000"><b>猫</b>：ふむ</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:04 [会場]</small><span style="color:#000000"><b>ウイルス</b>：先にこっちが動きます</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:05 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[-4]＞[ウイルス 16&gt;12] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:05 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[-7]＞[ウイルス 25&gt;18] </span></article>
+<article data-tab="会場" data-speaker="12"><small>22:06 [会場]</small><span style="color:#000000"><b>旧き看守</b>：その辺は待機でいい感じに調整したということで</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:06 [会場]</small><span style="color:#000000"><b>ウイルス</b>：応用技《死を運ぶもの》　創造９　死力2</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:06 [会場]</small><span style="color:#000000"><b>ウイルス</b>：1d6 60活性</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>22:06 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : (1D6) → 4</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:06 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[+11]＞[ウイルス 50&gt;61] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:06 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[+4]＞[ウイルス 12&gt;16(最大)] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:06 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+4]＞[ウイルス 18&gt;22] </span></article>
+<article data-tab="会場" data-speaker="14"><small>22:07 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）</b>：トラップ設置《魂喰らい》&gt;&gt;デス　転換</span></article>
+<article data-tab="見学" data-speaker="4"><small>22:07 [見学]</small><span style="color:#000000"><b>はむぱん</b>：なんだ6人もいるじゃんこりゃ楽勝だな</span></article>
+<article data-tab="会場" data-speaker="14"><small>22:08 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）</b>：デスの近くに寄ってきます</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:08 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[-4]＞[ウイルス 16&gt;12] [民衆（デスのクリーチャー） 9&gt;5] </span></article>
+<article data-tab="会場" data-speaker="6"><small>22:09 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『うええ～！　やめろよこっち来んな！　俺さん死体とかダメなタイプだから～！』</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:09 [会場]</small><span style="color:#000000"><b>猫</b>：寵愛します</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:10 [会場]</small><span style="color:#000000"><b>猫</b>：2d6 カメラに向けて投げキッス</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>22:10 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (2D6) → 4[3,1] → 4</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:11 [会場]</small><span style="color:#000000"><b>猫</b>：あまりウケが良くなかった……</span></article>
+<article data-tab="見学" data-speaker="1"><small>22:11 [見学]</small><span style="color:#000000"><b>プレイヤー</b>：不評だったようです</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:12 [リモ]</small><span style="color:#000000"><b>猫</b>：PPにズレがあるな　8点減らす時に間違えて8点増やしてそれからもう1回8点減らす時、最大制限に引っかかって6点ズレてます</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:13 [リモ]</small><span style="color:#000000"><b>猫</b>：現在PPと暴走は寵愛込で34</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:13 [リモ]</small><span style="color:#000000"><b>猫</b>：暴走？</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:13 [リモ]</small><span style="color:#000000"><b>猫</b>：暴走は寵愛込で59</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:14 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+4]＞[ウイルス 22&gt;26] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:14 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[-4]＞[ウイルス 61&gt;57] </span></article>
+<article data-tab="会場" data-speaker="13"><small>22:15 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：トラップ設置《ありがとうございました-1》&gt;&gt;デス</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:15 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-8]＞[猫 34&gt;26] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:15 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+8]＞[猫 59&gt;67] </span></article>
+<article data-tab="会場" data-speaker="8"><small>22:16 [会場]</small><span style="color:#000000"><b>猫</b>：1d6 また60活性</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>22:16 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (1D6) → 6</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:16 [リモ]</small><span style="color:#000000"><b>猫</b>：[HP現在値]変更[+6]＞[猫 5&gt;7(最大)] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:16 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[+6]＞[猫 26&gt;32] </span></article>
+<article data-tab="会場" data-speaker="8"><small>22:17 [会場]</small><span style="color:#000000"><b>猫</b>：やたら出目が良いので果てしなく不安</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:17 [会場]</small><span style="color:#000000"><b>猫</b>：エンドフェイズ……か？</span></article>
+<article data-tab="会場" data-speaker="12"><small>22:18 [会場]</small><span style="color:#000000"><b>旧き看守</b>：ですね</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:18 [会場]</small><span style="color:#000000"><b>猫</b>：たぶん全員行動した</span></article>
+<article data-tab="会場" data-speaker="12"><small>22:18 [会場]</small><span style="color:#000000"><b>旧き看守</b>：エンドフェイズ宣言ありましたらどうぞ</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:19 [会場]</small><span style="color:#000000"><b>猫</b>：マグタフZを4本ガブ飲み</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:19 [会場]</small><span style="color:#000000"><b>ウイルス</b>：宣言なし</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:20 [会場]</small><span style="color:#000000"><b>猫</b>：4d6</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>22:20 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (4D6) → 7[1,1,1,4] → 7</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:20 [会場]</small><span style="color:#000000"><b>猫</b>：ウッソだろお前</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:20 [会場]</small><span style="color:#000000"><b>猫</b>：「そして次は～……」</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:20 [会場]</small><span style="color:#000000"><b>猫</b>：「………………」突然黙り込みます</span></article>
+<article data-tab="見学" data-speaker="4"><small>22:20 [見学]</small><span style="color:#000000"><b>はむぱん</b>：連続攻撃したらさすがの看守もPPで息切れするかと思ったけどPP44あるし回復型だったわ </span></article>
+<article data-tab="見学" data-speaker="2"><small>22:20 [見学]</small><span style="color:#000000"><b>ウルフ</b>：息切れしたところで回避された分のダメージロールが帰って来るわけでもないから結局火力足りないじゃんこれってなるんだよね</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:21 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『……？？？』</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:21 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『お、おい、どうしたんだ……？』</span></article>
+<article data-tab="見学" data-speaker="4"><small>22:21 [見学]</small><span style="color:#000000"><b>はむぱん</b>：なんちゅーもんをうみだしとんや・・・</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:21 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[-7]＞[猫 67&gt;60] </span></article>
+<article data-tab="会場" data-speaker="8"><small>22:22 [会場]</small><span style="color:#000000"><b>猫</b>：「なめこ」</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:22 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『は？』</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:22 [会場]</small><span style="color:#000000"><b>猫</b>：「なめこの野武士が半回転していじめられる……」</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:22 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『？？？？』</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:23 [会場]</small><span style="color:#000000"><b>猫</b>：「お菊さんの瓦門が山田田中太郎に捕まってにゃんこ蕎麦……」</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:23 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『こいつこのタイミングでバッドトリップしやがった！！！！！！！』</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:23 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『起きろー！　起きろー！！！！　ふざけんなー！！！』　ゆさゆさ</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:24 [会場]</small><span style="color:#000000"><b>猫</b>：「HP7/PP32/暴走60%/10D/総消費26pp」</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:24 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『何が！？！？』＠HP16/PP26/暴走57%/3D/総消費18pp</span></article>
+<article data-tab="会場" data-speaker="14"><small>22:25 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）</b>：クリの方はぼくがHP5/9です　他の皆は9/9です</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:26 [会場]</small><span style="color:#000000"><b>ウルフ</b>：３R目！</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:26 [会場]</small><span style="color:#000000"><b>ウルフ</b>：特にみんな宣言なし</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:26 [会場]</small><span style="color:#000000"><b>ウルフ</b>：そのまま手番</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:27 [会場]</small><span style="color:#000000"><b>ウイルス</b>：遅くなったけど感知！！！！！</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:27 [会場]</small><span style="color:#000000"><b>ウイルス</b>：職人！！！！！！！！</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:27 [会場]</small><span style="color:#000000"><b>ウイルス</b>：威圧・知識・俊敏の3つが3で、観察と察知は4なのでギリギリ職人対象です</span></article>
+<article data-tab="見学" data-speaker="2"><small>22:29 [見学]</small><span style="color:#000000"><b>ウルフ</b>：もしかして接続切れてる……？</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:30 [会場]</small><span style="color:#000000"><b>ウルフ</b>：恐ろしく不安だけど続けます</span></article>
+<article data-tab="見学" data-speaker="4"><small>22:31 [見学]</small><span style="color:#000000"><b>はむぱん</b>：いるよ</span></article>
+<article data-tab="見学" data-speaker="4"><small>22:32 [見学]</small><span style="color:#000000"><b>はむぱん</b>：この世界にいるのは君と僕の二人だけだよ</span></article>
+<article data-tab="見学" data-speaker="2"><small>22:32 [見学]</small><span style="color:#000000"><b>ウルフ</b>：良かった……</span></article>
+<article data-tab="見学" data-speaker="2"><small>22:32 [見学]</small><span style="color:#000000"><b>ウルフ</b>：良くない！！！！！</span></article>
+<article data-tab="見学" data-speaker="1"><small>22:32 [見学]</small><span style="color:#000000"><b>プレイヤー</b>：首と背中が痛くて眠気も大変です</span></article>
+<article data-tab="見学" data-speaker="2"><small>22:32 [見学]</small><span style="color:#000000"><b>ウルフ</b>：それは寝て！！！！！！！</span></article>
+<article data-tab="見学" data-speaker="5"><small>22:32 [見学]</small><span style="color:#000000"><b>見学少女</b>：ただちに寝てください</span></article>
+<article data-tab="見学" data-speaker="4"><small>22:32 [見学]</small><span style="color:#000000"><b>はむぱん</b>：21時から開始でまだ始まってないの？</span></article>
+<article data-tab="雑談" data-speaker="12"><small>22:32 [雑談]</small><span style="color:#000000"><b>旧き看守</b>：私の発言反映されてなーい！</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:32 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[-1]＞[ウイルス 26&gt;25] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:32 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+1]＞[ウイルス 25&gt;26] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:32 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[-1]＞[ウイルス 26&gt;25] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:32 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：反復横跳びやめろ</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:32 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[+1]＞[ウイルス 57&gt;58] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:32 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[因子D現在値]変更[+1]＞[ウイルス 6&gt;7] </span></article>
+<article data-tab="見学" data-speaker="11"><small>22:33 [見学]</small><span style="color:#000000"><b>あさづけ</b>：おつや…</span></article>
+<article data-tab="見学" data-speaker="1"><small>22:33 [見学]</small><span style="color:#000000"><b>プレイヤー</b>：おやすみなさい…</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:33 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：これも繁栄してねーじゃねーか</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:33 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：因子は今ので9d6になりました</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:33 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[因子D現在値]変更[+1]＞[ウイルス 8&gt;9] </span></article>
+<article data-tab="会場" data-speaker="12"><small>22:34 [会場]</small><span style="color:#000000"><b>旧き看守</b>：あ、感知はもう倍差結果だしてるので、職人の因子だけどうぞ</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:34 [会場]</small><span style="color:#000000"><b>ウルフ</b>：倍差感知はレギュレーション</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:34 [会場]</small><span style="color:#000000"><b>ウルフ</b>：えーっとこのラウンドが最後だから……</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:35 [会場]</small><span style="color:#000000"><b>ウルフ</b>：《メモ》創造9</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:35 [会場]</small><span style="color:#000000"><b>猫</b>：あ、タマちゃんです</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:36 [会場]</small><span style="color:#000000"><b>猫</b>：今回は死力なーい</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:36 [会場]</small><span style="color:#000000"><b>猫</b>：瞑想</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:36 [会場]</small><span style="color:#000000"><b>猫</b>：9+1d6</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>22:36 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (9+1D6) → 9+2[2] → 11</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:36 [会場]</small><span style="color:#000000"><b>猫</b>：まぁまぁ</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:36 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-9]＞[猫 32&gt;23] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:36 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+9]＞[猫 60&gt;69] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:36 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[-11]＞[猫 69&gt;58] </span></article>
+<article data-tab="会場" data-speaker="8"><small>22:37 [会場]</small><span style="color:#000000"><b>猫</b>：誰だオルレ追加【命：３】強化【行：１】なんてクソ燃費技を突っ込んだ馬鹿は……</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:37 [会場]</small><span style="color:#000000"><b>猫</b>：取り回しがクソってわかるだろ……せめて追加系１つ減らしとけや……</span></article>
+<article data-tab="会場" data-speaker="13"><small>22:38 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：allr 応用技《ありがとうございました-2》&gt;&gt;allr</span></article>
+<article data-tab="会場" data-speaker="15" data-dice><small>22:38 [会場]</small><span style="color:#000000"><b>&lt;BCDice：民衆（タマのクリーチャー）&gt;</b>：Yggdrasill : オールレンジ判定 → 2 → 発動成功</span></article>
+<article data-tab="会場" data-speaker="13"><small>22:38 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：セーフ</span></article>
+<article data-tab="会場" data-speaker="13"><small>22:38 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：AEはなし。転換もない　というか消費PP10なのでできない</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:39 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-10]＞[猫 23&gt;13] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:39 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+10]＞[猫 58&gt;68] </span></article>
+<article data-tab="会場" data-speaker="16"><small>22:40 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：あっ</span></article>
+<article data-tab="会場" data-speaker="12"><small>22:41 [会場]</small><span style="color:#000000"><b>旧き看守</b>：9クリですもんね…</span></article>
+<article data-tab="会場" data-speaker="16"><small>22:41 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：供給忘れてた……！</span></article>
+<article data-tab="会場" data-speaker="16"><small>22:41 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：僕が動いた後にタマちゃんが供給してさっきの行動したことにしていいですか！？</span></article>
+<article data-tab="会場" data-speaker="16"><small>22:42 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：駄目ならダメでこのまま動きます！</span></article>
+<article data-tab="会場" data-speaker="12"><small>22:43 [会場]</small><span style="color:#000000"><b>旧き看守</b>：供給はプリアク前で手番使わないんですね<br>ならまぁいいですよ</span></article>
+<article data-tab="会場" data-speaker="16"><small>22:43 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：すいません！</span></article>
+<article data-tab="会場" data-speaker="16"><small>22:43 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：いやでもそうか……結局供給でタイミングずらしたところでra70は……</span></article>
+<article data-tab="会場" data-speaker="16"><small>22:43 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：しゃーない……トラップ設置《ありがとうございました-1》&gt;&gt;デス<br>これは転換、HP9なのでギリギリ足りる</span></article>
+<article data-tab="会場" data-speaker="12"><small>22:45 [会場]</small><span style="color:#000000"><b>旧き看守</b>：イチタリタ</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:45 [会場]</small><span style="color:#000000"><b>ウルフ</b>：これでタマ側の手番は全て終了　続いてデス</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:45 [リモ]</small><span style="color:#000000"><b>猫</b>：[HP現在値]変更[-8]＞[民衆（タマのクリーチャー）_2 9&gt;1] [猫 7&gt;-1] </span></article>
+<article data-tab="会場" data-speaker="8"><small>22:46 [会場]</small><span style="color:#000000"><b>猫</b>：さっきクソオルレ撃った時に60活性してない</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:46 [会場]</small><span style="color:#000000"><b>猫</b>：1d6</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>22:46 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (1D6) → 1</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:46 [会場]</small><span style="color:#000000"><b>猫</b>：はい</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:46 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[+1]＞[猫 13&gt;14] </span></article>
+<article data-tab="会場" data-speaker="12"><small>22:47 [会場]</small><span style="color:#000000"><b>旧き看守</b>：はい</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:48 [会場]</small><span style="color:#000000"><b>ウイルス</b>：こっちのクリ2体　既に感知はしたので本体の手番はなし</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:48 [リモ]</small><span style="color:#000000"><b>猫</b>：「かわにしのせぐちきぬのべばしたきやまうぐいすのもりつづみがたきただひらのいちのとりいうねのやましたささべこうふうだいときわだいみょうけんぐち……」<br></span></article>
+<article data-tab="会場" data-speaker="14"><small>22:49 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）</b>：allr 応用技《オーバーシュート》</span></article>
+<article data-tab="会場" data-speaker="17" data-dice><small>22:49 [会場]</small><span style="color:#000000"><b>&lt;BCDice：民衆（デスのクリーチャー）&gt;</b>：Yggdrasill : オールレンジ判定 → 2 → 発動成功</span></article>
+<article data-tab="会場" data-speaker="14"><small>22:49 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）</b>：セーフ！！！！！</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:49 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+4]＞[ウイルス 25&gt;28(最大)] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:49 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+2]＞[ウイルス 28&gt;28(最大)] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:49 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[-6]＞[ウイルス 25&gt;19] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:49 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[暴走率現在値]変更[+6]＞[ウイルス 58&gt;64] </span></article>
+<article data-tab="会場" data-speaker="6"><small>22:50 [会場]</small><span style="color:#000000"><b>ウイルス</b>：1d6 60活性</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>22:50 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : (1D6) → 6</span></article>
+<article data-tab="見学" data-speaker="4"><small>22:50 [見学]</small><span style="color:#000000"><b>はむぱん</b>：……いつ戦闘が始まるんです？</span></article>
+<article data-tab="見学" data-speaker="6"><small>22:50 [見学]</small><span style="color:#000000"><b>ウイルス</b>：まだカップラーメンあっためてる途中です</span></article>
+<article data-tab="リモ" data-speaker="6"><small>22:50 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[PP現在値]変更[+6]＞[ウイルス 19&gt;25] </span></article>
+<article data-tab="会場" data-speaker="18"><small>22:51 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）_2</b>：トラップ設置《魂喰らい》&gt;&gt;デス　転換</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:52 [会場]</small><span style="color:#000000"><b>ウイルス</b>：手番はこれで全部か……</span></article>
+<article data-tab="リモ" data-speaker="18"><small>22:52 [リモ]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）_2</b>：[HP現在値]変更[-4]＞[民衆（デスのクリーチャー）_2 9&gt;5] </span></article>
+<article data-tab="会場" data-speaker="6"><small>22:53 [会場]</small><span style="color:#000000"><b>ウイルス</b>：寂しくなるな……</span></article>
+<article data-tab="会場" data-speaker="10"><small>22:54 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：エンドフェイズー</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:54 [会場]</small><span style="color:#000000"><b>猫</b>：……抑制B7？</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:55 [会場]</small><span style="color:#000000"><b>猫</b>：いやどころじゃねぇなこれ</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:55 [会場]</small><span style="color:#000000"><b>猫</b>：流石に70いかないって想定に無理があるか……</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:56 [会場]</small><span style="color:#000000"><b>猫</b>：PPBを7＠</span></article>
+<article data-tab="会場" data-speaker="10"><small>22:57 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：ＰＰＢどうぞ</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:57 [会場]</small><span style="color:#000000"><b>ウイルス</b>：こっちは宣言なし</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:57 [会場]</small><span style="color:#000000"><b>猫</b>：7d6</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>22:57 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (7D6) → 29[4,5,5,3,1,5,6] → 29</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:57 [会場]</small><span style="color:#000000"><b>猫</b>：よし</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:57 [会場]</small><span style="color:#000000"><b>猫</b>：これでようやく五分</span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:57 [リモ]</small><span style="color:#000000"><b>猫</b>：[因子D現在値]変更[-7]＞[猫 14&gt;7] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>22:57 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[+29]＞[猫 14&gt;39(最大)] </span></article>
+<article data-tab="会場" data-speaker="10"><small>22:58 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：では</span></article>
+<article data-tab="会場" data-speaker="10"><small>22:58 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：戦闘開始だ！</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:58 [会場]</small><span style="color:#000000"><b>猫</b>：ようやく！！！！</span></article>
+<article data-tab="会場" data-speaker="12"><small>22:59 [会場]</small><span style="color:#000000"><b>旧き看守</b>：イニシアフェイズ　行動値7</span></article>
+<article data-tab="会場" data-speaker="2"><small>22:59 [会場]</small><span style="color:#000000"><b>ウルフ</b>：あまりにお待たせしました……</span></article>
+<article data-tab="会場" data-speaker="19"><small>22:59 [会場]</small><span style="color:#000000"><b>旧き看守_2</b>：同じく行動値7</span></article>
+<article data-tab="会場" data-speaker="10"><small>22:59 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：準備2h！！！</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:59 [会場]</small><span style="color:#000000"><b>猫</b>：ぼーっとしてます</span></article>
+<article data-tab="会場" data-speaker="10"><small>22:59 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：詰将棋ゆえ致し方なし…</span></article>
+<article data-tab="会場" data-speaker="6"><small>22:59 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『ひぃ～！』　タマごとゾンビたちに運んでもらって逃げます</span></article>
+<article data-tab="会場" data-speaker="8"><small>22:59 [会場]</small><span style="color:#000000"><b>猫</b>：行動値6、強化【行】オルレが2枚で+8、計14　AEなし＠</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:00 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：行動値9、強化【行】オルレが2枚で+8、計17　AEなし＠</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:00 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：上に同じ＠</span></article>
+<article data-tab="会場" data-speaker="20"><small>23:00 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_3</b>：ぼくも～</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:00 [会場]</small><span style="color:#000000"><b>ウイルス</b>：行動値1　強化【行】オルレが2枚で+8、計9　とりあえずAEなし</span></article>
+<article data-tab="会場" data-speaker="14"><small>23:01 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）</b>：行動値9、強化【行】オルレが2枚で+8、計17　AEなし＠</span></article>
+<article data-tab="会場" data-speaker="18"><small>23:01 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）_2</b>：上に同じ＠</span></article>
+<article data-tab="雑談" data-speaker="2"><small>23:01 [雑談]</small><span style="color:#000000"><b>ウルフ</b>：状況投げとくか</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:03 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：民衆＿タマ1,2,3 デス1,2&gt;猫＞ウイルス＞看守1,2</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:03 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：では民衆たちからどーぞ</span></article>
+<article data-tab="情報" data-speaker="2"><small>23:03 [情報]</small><span style="color:#000000"><b>ウルフ</b>：タマ：HP7/PP39/暴走68%/7D/総消費45pp<br>デス：HP16/PP26/暴走57%/9D/総消費18pp<br>タマのクリーチャー①：HP9/9<br>タマのクリーチャー➁：HP1/9<br>タマのクリーチャー③：HP9/9<br>デスのクリーチャー①：HP5/9<br>デスのクリーチャー➁：HP5/9</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:04 [見学]</small><span style="color:#000000"><b>はむぱん</b>：始まってしまった</span></article>
+<article data-tab="情報" data-speaker="2"><small>23:06 [情報]</small><span style="color:#000000"><b>ウルフ</b>：トラップ設置状況<br>タマ：なし<br>デス：なし<br>タマのクリーチャー①：《ありがとうございました-1》Tｒ【タイミング：命中判定】（強化【命：４】）&gt;&gt;デス<br>タマのクリーチャー➁：《ありがとうございました-1》Tｒ【タイミング：命中判定】（強化【命：４】）&gt;&gt;デス<br>タマのクリーチャー③：なし<br>デスのクリーチャー①：《魂喰らい》Tｒ【タイミング：命中判定】（強化【命：２】）&gt;&gt;デス<br>デスのクリーチャー➁：《魂喰らい》Tｒ【タイミング：命中判定】（強化【命：２】）&gt;&gt;デス</span></article>
+<article data-tab="情報" data-speaker="2"><small>23:06 [情報]</small><span style="color:#000000"><b>ウルフ</b>：ついでに言えばオルレ追加【命：３】＋追加【命：１】がそれぞれ全員に付与されている</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:08 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：行方をくらましていたかと思われていたクリーチャーの一団が看守へと襲い掛かります<br>……RP上の話で、攻撃行動じゃないけど</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:08 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：《あなたのことですよ-1》&gt;&gt;デス 転換</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:09 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：……</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:09 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：消費PP9じゃねーかこの技ｗｗｗｗｗｗ</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:09 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：違う！</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:09 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：８じゃねーか！</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:09 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：これで消える予定だったのに1点余った……</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:10 [会場]</small><span style="color:#000000"><b>旧き看守</b>：ん？</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:10 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：いや、トラップじゃないから９で合ってるのか</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:10 [会場]</small><span style="color:#000000"><b>旧き看守</b>：攻撃↑ x4　コンテde</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:10 [会場]</small><span style="color:#000000"><b>旧き看守</b>：9であってますね</span></article>
+<article data-tab="会場" data-speaker="13"><small>23:10 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）</b>：ちゃんと想定通り無駄なく消えます！　良かった</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:10 [会場]</small><span style="color:#000000"><b>ウルフ</b>：そして疑問なんですが、これ追加系残るのか？</span></article>
+<article data-tab="見学" data-speaker="3"><small>23:10 [見学]</small><span style="color:#000000"><b>T</b>：まぁこの前ウルフと一緒にやった模擬なんて作戦会議3時間戦闘前RP2時間だったし……</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:11 [会場]</small><span style="color:#000000"><b>ウルフ</b>：そもそもチヒロ卓だと応用技使用者が死んだ場合ってどういう裁定でしたっけ<br>効果残りますっけ？</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:12 [会場]</small><span style="color:#000000"><b>旧き看守</b>：コンテニューは残ります</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:12 [会場]</small><span style="color:#000000"><b>ウルフ</b>：特殊継続の追加はどんなもんですかね</span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:12 [リモ]</small><span style="color:#000000"><b>猫</b>：[HP現在値]変更[-9]＞[民衆（タマのクリーチャー） 9&gt;0] </span></article>
+<article data-tab="会場" data-speaker="12"><small>23:13 [会場]</small><span style="color:#000000"><b>旧き看守</b>：追加系は……まぁ消費するまでは残しておきますか<br>誰の追加系がどれだけとか遡及して管理するの大変だし…</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:13 [会場]</small><span style="color:#000000"><b>ウルフ</b>：ほい</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:13 [会場]</small><span style="color:#000000"><b>ウルフ</b>：ちなみに追加オルレ撃ったのはたしかこいつ（今消えたやつ）でした</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:13 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：まぁ次</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:14 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：調整ミスにつき普通に強化技を打ちます！！！！！！</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:14 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：cont 応用技《あなたのことですよ-1》&gt;&gt;デス</span></article>
+<article data-tab="会場" data-speaker="21" data-dice><small>23:14 [会場]</small><span style="color:#000000"><b>&lt;BCDice：民衆（タマのクリーチャー）_2&gt;</b>：Yggdrasill : コンティニュー判定 → 3 → 1R追加</span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:14 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-9]＞[猫 39&gt;30] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:14 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[-9]＞[猫 68&gt;59] </span></article>
+<article data-tab="会場" data-speaker="8"><small>23:15 [会場]</small><span style="color:#000000"><b>猫</b>：これだけ準備してもra70トチったら終わりという儚さがある</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:15 [会場]</small><span style="color:#000000"><b>猫</b>：1d6</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:15 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (1D6) → 2</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:15 [会場]</small><span style="color:#000000"><b>猫</b>：rra70</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:15 [会場]</small><span style="color:#000000"><b>猫</b>：ra70</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:15 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (RA70) 暴走Lv.3(1) → 自爆【自爆ダメージ。自身に能力攻撃ロールダメージ。防御無視】</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:15 [会場]</small><span style="color:#000000"><b>ウイルス</b>：逆転</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:15 [会場]</small><span style="color:#000000"><b>猫</b>：ra70</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:15 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (RA70) 暴走Lv.3(1) → 自爆【自爆ダメージ。自身に能力攻撃ロールダメージ。防御無視】</span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:15 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+9]＞[猫 68&gt;77] </span></article>
+<article data-tab="会場" data-speaker="12"><small>23:16 [会場]</small><span style="color:#000000"><b>旧き看守</b>：ｱｯ</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:16 [会場]</small><span style="color:#000000"><b>ウイルス</b>：逆転</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:16 [会場]</small><span style="color:#000000"><b>猫</b>：ra70</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:16 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (RA70) 暴走Lv.3(3) → 暴発【ランダム攻撃。基本的に能力攻撃。対象は自分、キャラ、オブジェクトの三種類】</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:16 [会場]</small><span style="color:#000000"><b>猫</b>：ぐわあああああああああ</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:16 [会場]</small><span style="color:#000000"><b>猫</b>：ぐわああああああああああああああ</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:16 [会場]</small><span style="color:#000000"><b>猫</b>：よりにもよってかよ！！！！！！！！</span></article>
+<article data-tab="見学" data-speaker="2"><small>23:17 [見学]</small><span style="color:#000000"><b>ウルフ</b>：やっぱリテイクも持っとくべきだった……！　瞑想なんか握ってる場合じゃなかったんだ！</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:18 [会場]</small><span style="color:#000000"><b>旧き看守</b>：[看守1,看守2,タマ,デス,民衆T,民衆D1,民衆D2,シャッター]<br>であってる…？</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:18 [会場]</small><span style="color:#000000"><b>猫</b>：choice[看守1,看守2,タマ,デス,民衆T,民衆D1,民衆D2,シャッター] 良い風になるわけがない</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:18 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (choice[看守1,看守2,タマ,デス,民衆T,民衆D1,民衆D2,シャッター]) → 看守1</span></article>
+<article data-tab="見学" data-speaker="11"><small>23:18 [見学]</small><span style="color:#000000"><b>あさづけ</b>：暴走システムが牙をむく</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:19 [会場]</small><span style="color:#000000"><b>旧き看守</b>：ほう</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:19 [会場]</small><span style="color:#000000"><b>猫</b>：お！！！！！！！</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:19 [会場]</small><span style="color:#000000"><b>猫</b>：何とかなるか……？</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:19 [会場]</small><span style="color:#000000"><b>猫</b>：エスパーなのでSS使われるとしてですが、宣言なし＠</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:19 [会場]</small><span style="color:#000000"><b>旧き看守</b>：タマの暴発だからSSですね、宣言なし＠</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:19 [会場]</small><span style="color:#000000"><b>猫</b>：……あっ</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:19 [会場]</small><span style="color:#000000"><b>猫</b>：追加系が……ある！</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:19 [会場]</small><span style="color:#000000"><b>猫</b>：cf20+1d6+1+d6+3d6 調子こいて場設置とかおいてなくて良かった～</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:19 [会場]</small><span style="color:#000000"><b>猫</b>：cf20+1d6+1d6+3d6 </span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:19 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (CF20+1D6+1D6+3D6) → 計【 42 】 ： 20+3[3]+6[6]+10[5,2,3] (cr:1)+3[3] (cr:計1回)</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:19 [見学]</small><span style="color:#000000"><b>はむぱん</b>：看守が回避Bきってカウンター！？</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:19 [見学]</small><span style="color:#000000"><b>はむぱん</b>：まぁ追加撒いてるし当たるだろう</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:20 [会場]</small><span style="color:#000000"><b>旧き看守</b>：cf17+1d6</span></article>
+<article data-tab="会場" data-speaker="22" data-dice><small>23:20 [会場]</small><span style="color:#000000"><b>&lt;BCDice：旧き看守&gt;</b>：Yggdrasill : (CF17+1D6) → 計【 21 】 ： 17+4[4]</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:20 [会場]</small><span style="color:#000000"><b>旧き看守</b>：丁度倍差</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:20 [会場]</small><span style="color:#000000"><b>猫</b>：場設置命中トリガーとかおいてたらこれで全部おじゃんになってたんだよな</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:20 [会場]</small><span style="color:#000000"><b>猫</b>：2d6+5+1d6 勝ったのう</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:20 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (2D6+5+1D6) → 7[6,1]+5+2[2] → 14</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:20 [会場]</small><span style="color:#000000"><b>猫</b>：たった5点しか通らない</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:21 [会場]</small><span style="color:#000000"><b>旧き看守</b>：抵抗9 5ダメ</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:21 [会場]</small><span style="color:#000000"><b>猫</b>：「シトシン！！！！！！！！！！！」　バッドトリップから戻ってきます</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:21 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：あとは制御異常とか引かない限り最強</span></article>
+<article data-tab="リモ" data-speaker="19"><small>23:21 [リモ]</small><span style="color:#000000"><b>旧き看守_2</b>：[HP現在値]変更[-5]＞[旧き看守 80&gt;75] </span></article>
+<article data-tab="会場" data-speaker="12"><small>23:22 [会場]</small><span style="color:#000000"><b>旧き看守</b>：何かしらの干渉を受けたと察知し、貴方達を排除する意志を持ったようです＠</span></article>
+<article data-tab="会場" data-speaker="20"><small>23:22 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_3</b>：cont トラップ設置《あなたのことですよ-1》&gt;&gt;デス</span></article>
+<article data-tab="会場" data-speaker="23" data-dice><small>23:22 [会場]</small><span style="color:#000000"><b>&lt;BCDice：民衆（タマのクリーチャー）_3&gt;</b>：Yggdrasill : コンティニュー判定 → 6 → 2R追加</span></article>
+<article data-tab="会場" data-speaker="20"><small>23:22 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_3</b>：トラップではない</span></article>
+<article data-tab="会場" data-speaker="20"><small>23:22 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_3</b>：コンテです</span></article>
+<article data-tab="リモ" data-speaker="6"><small>23:23 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[-9]＞[民衆（タマのクリーチャー）_3 9&gt;0] </span></article>
+<article data-tab="会場" data-speaker="12"><small>23:24 [会場]</small><span style="color:#000000"><b>旧き看守</b>：はい</span></article>
+<article data-tab="会場" data-speaker="14"><small>23:24 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）</b>：私たちです</span></article>
+<article data-tab="会場" data-speaker="14"><small>23:24 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）</b>：応用技《ソウルイーター》&gt;&gt;本体　転換</span></article>
+<article data-tab="会場" data-speaker="18"><small>23:25 [会場]</small><span style="color:#000000"><b>民衆（デスのクリーチャー）_2</b>：同様にデスへ転換しつつソウルイーター</span></article>
+<article data-tab="リモ" data-speaker="6"><small>23:25 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[-5]＞[ウイルス 16&gt;11] [民衆（デスのクリーチャー）_2 5&gt;0] </span></article>
+<article data-tab="リモ" data-speaker="6"><small>23:25 [リモ]</small><span style="color:#000000"><b>ウイルス</b>：[HP現在値]変更[-5]＞[ウイルス 11&gt;6] [民衆（デスのクリーチャー） 5&gt;0] </span></article>
+<article data-tab="会場" data-speaker="2"><small>23:26 [会場]</small><span style="color:#000000"><b>ウルフ</b>：亡者たちが看守へ群がります。</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:26 [会場]</small><span style="color:#000000"><b>ウルフ</b>：ヌメヌメします。</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:27 [会場]</small><span style="color:#000000"><b>猫</b>：タマちゃんの手番かぁ</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:27 [会場]</small><span style="color:#000000"><b>猫</b>：おまえ何しとんねん</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:27 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：え？</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:27 [会場]</small><span style="color:#000000"><b>猫</b>：おまえだけ何ぼーっと突っ立っとんねん</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:27 [会場]</small><span style="color:#000000"><b>猫</b>：はよ行ってこんかい</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:27 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：はぁ……</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:28 [会場]</small><span style="color:#000000"><b>猫</b>：はぁとちゃうねん</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:28 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：はい</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:28 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：すいません</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:29 [会場]</small><span style="color:#000000"><b>旧き看守</b>：タマの手番だったかな？</span></article>
+<article data-tab="会場" data-speaker="16"><small>23:29 [会場]</small><span style="color:#000000"><b>民衆（タマのクリーチャー）_2</b>：任意消滅します＠</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:29 [会場]</small><span style="color:#000000"><b>旧き看守</b>：はい</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:29 [会場]</small><span style="color:#000000"><b>猫</b>：タマちゃんの手番です</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:29 [会場]</small><span style="color:#000000"><b>猫</b>：応用技《重なり合う”ねこ”》&gt;&gt;デス</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:29 [会場]</small><span style="color:#000000"><b>猫</b>：強化【攻：５】です</span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:29 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-9]＞[猫 30&gt;21] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:29 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[-9]＞[猫 77&gt;68] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:29 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+9]＞[猫 77&gt;86] </span></article>
+<article data-tab="会場" data-speaker="12"><small>23:30 [会場]</small><span style="color:#000000"><b>旧き看守</b>：こわいな０</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:30 [会場]</small><span style="color:#000000"><b>ウイルス</b>：はぁ……</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:30 [会場]</small><span style="color:#000000"><b>ウイルス</b>：やっと</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:30 [会場]</small><span style="color:#000000"><b>ウイルス</b>：やっとこのボスバトルが始まる</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:30 [会場]</small><span style="color:#000000"><b>ウイルス</b>：ここまで全部お膳立てというか茶番なんだよ</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:31 [会場]</small><span style="color:#000000"><b>旧き看守</b>：はい</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:31 [会場]</small><span style="color:#000000"><b>旧き看守</b>：宣言どうぞ</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:31 [会場]</small><span style="color:#000000"><b>ウイルス</b>：allr 応用技《j u n g f r ∀ u》&gt;&gt;allr<br>応用技《悪疫よ》&gt;&gt;自身</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>23:31 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : オールレンジ判定 → 1 → 発動失敗【技対象が敵味方含めた全員となる】</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:31 [会場]</small><span style="color:#000000"><b>ウイルス</b>：はい</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:31 [会場]</small><span style="color:#000000"><b>旧き看守</b>：はい</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:31 [会場]</small><span style="color:#000000"><b>ウイルス</b>：止めません</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:31 [会場]</small><span style="color:#000000"><b>ウイルス</b>：後はタマちゃんがどうなろうが知ったこっちゃないんで</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:31 [会場]</small><span style="color:#000000"><b>猫</b>：えぇ！？</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:31 [会場]</small><span style="color:#000000"><b>旧き看守</b>：発動者は巻き込まれますか？（大事な確認）</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:31 [会場]</small><span style="color:#000000"><b>ウイルス</b>：巻き込まれまーせん！</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:31 [会場]</small><span style="color:#000000"><b>ウイルス</b>：うちのキャラはオルレは基本自分をまきこみません！（リアリスト）</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:31 [会場]</small><span style="color:#000000"><b>ウイルス</b>：さて、AEは……</span></article>
+<article data-tab="雑談" data-speaker="4"><small>23:31 [雑談]</small><span style="color:#000000"><b>はむぱん</b>：タマちゃーん！</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:32 [会場]</small><span style="color:#000000"><b>ウイルス</b>：あぁそうだ</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:32 [会場]</small><span style="color:#000000"><b>ウイルス</b>：AEはないけど消費アイテム【ネクスト】使います<br>SO1→SO0</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:32 [会場]</small><span style="color:#000000"><b>猫</b>：はい！</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:32 [会場]</small><span style="color:#000000"><b>猫</b>：はいはいはいはい！</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:33 [会場]</small><span style="color:#000000"><b>猫</b>：連携Bします！</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:34 [会場]</small><span style="color:#000000"><b>旧き看守</b>：はい</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:34 [会場]</small><span style="color:#000000"><b>猫</b>：連携B《重なり合う”ねこ”》&gt;&gt;デス＠</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:34 [会場]</small><span style="color:#000000"><b>旧き看守</b>：では対抗</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:34 [会場]</small><span style="color:#000000"><b>旧き看守</b>：【エール】→看守2 回避B2</span></article>
+<article data-tab="会場" data-speaker="19"><small>23:34 [会場]</small><span style="color:#000000"><b>旧き看守_2</b>：では【エール】→看守1 B2B2</span></article>
+<article data-tab="会場" data-speaker="19"><small>23:34 [会場]</small><span style="color:#000000"><b>旧き看守_2</b>：回避B2!!!</span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:34 [リモ]</small><span style="color:#000000"><b>猫</b>：[PP現在値]変更[-9]＞[猫 21&gt;12] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:34 [リモ]</small><span style="color:#000000"><b>猫</b>：[暴走率現在値]変更[+9]＞[猫 86&gt;95] </span></article>
+<article data-tab="会場" data-speaker="2"><small>23:35 [会場]</small><span style="color:#000000"><b>ウルフ</b>：……のみですかね？</span></article>
+<article data-tab="リモ" data-speaker="19"><small>23:35 [リモ]</small><span style="color:#000000"><b>旧き看守_2</b>：[PP現在値]変更[-4]＞[旧き看守 44&gt;40] </span></article>
+<article data-tab="リモ" data-speaker="19"><small>23:35 [リモ]</small><span style="color:#000000"><b>旧き看守_2</b>：[PP現在値]変更[-4]＞[旧き看守 40&gt;36] [旧き看守_2 44&gt;40] </span></article>
+<article data-tab="リモ" data-speaker="19"><small>23:35 [リモ]</small><span style="color:#000000"><b>旧き看守_2</b>：[暴走率現在値]変更[+4]＞[旧き看守 39&gt;43] [旧き看守_2 39&gt;43] </span></article>
+<article data-tab="リモ" data-speaker="19"><small>23:35 [リモ]</small><span style="color:#000000"><b>旧き看守_2</b>：[暴走率現在値]変更[+4]＞[旧き看守 43&gt;47] </span></article>
+<article data-tab="リモ" data-speaker="19"><small>23:35 [リモ]</small><span style="color:#000000"><b>旧き看守_2</b>：[PP現在値]変更[+4]＞[旧き看守 36&gt;40] </span></article>
+<article data-tab="リモ" data-speaker="8"><small>23:35 [リモ]</small><span style="color:#000000"><b>猫</b>：[因子D現在値]変更[-1]＞[猫 12&gt;11] </span></article>
+<article data-tab="リモ" data-speaker="19"><small>23:35 [リモ]</small><span style="color:#000000"><b>旧き看守_2</b>：[暴走率現在値]変更[-4]＞[旧き看守 47&gt;43] </span></article>
+<article data-tab="リモ" data-speaker="19"><small>23:35 [リモ]</small><span style="color:#000000"><b>旧き看守_2</b>：[因子D現在値]変更[-2]＞[旧き看守 4&gt;2] [旧き看守_2 4&gt;2] </span></article>
+<article data-tab="会場" data-speaker="10"><small>23:36 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：です</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:36 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：＠</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:36 [会場]</small><span style="color:#000000"><b>ウルフ</b>：マジか！</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:36 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：全ブッパしないのはコンテ見えてるから</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:36 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：あと返しの手番なぐるから</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:36 [会場]</small><span style="color:#000000"><b>ウルフ</b>：なんだよ……私はてっきり……全部ここにぶっこむと思ってたから……</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:36 [会場]</small><span style="color:#000000"><b>ウルフ</b>：因子も前借して……</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:38 [会場]</small><span style="color:#000000"><b>旧き看守</b>：命中どうぞ？</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:38 [会場]</small><span style="color:#000000"><b>ウルフ</b>：えーっとそっちの回避期待値はいくらになってんだっけな……</span></article>
+<article data-tab="情報" data-speaker="2"><small>23:38 [情報]</small><span style="color:#000000"><b>ウルフ</b>：デス：自身に強化【攻：２】<br>タマ：強化【攻：５】＊２（連携Bと手番）<br>群衆T1：強化【攻：４】<br>群衆T2：強化【攻：４】<br>群衆T3：強化【攻：４】<br><br>火力についてはたぶんこれで合ってる</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:39 [会場]</small><span style="color:#000000"><b>ウルフ</b>：両方回避Bしつつエールしてるだけだから+10.5か</span></article>
+<article data-tab="雑談" data-speaker="10"><small>23:39 [雑談]</small><span style="color:#000000"><b>チヒロ＠GM</b>：行動パターンとして　コンセもブーストも相手がしないならしないし…</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:40 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：期待値は28かな</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:40 [会場]</small><span style="color:#000000"><b>ウルフ</b>：よし、なら対抗なし</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:40 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：こいやー</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:40 [会場]</small><span style="color:#000000"><b>ウイルス</b>：死体や床がヌルヌルしています。</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:40 [会場]</small><span style="color:#000000"><b>ウイルス</b>：そこに着火したマッチの束を投げ込みます。</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:40 [見学]</small><span style="color:#000000"><b>はむぱん</b>：1d6=15くらい見せてやってくれ！！</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:41 [会場]</small><span style="color:#000000"><b>ウイルス</b>：cf21+2d6+1d6+3d6+8+8+16+16 KABOOM</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>23:41 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : (CF21+2D6+1D6+3D6+8+8+16+16) → 計【 94 】 ： 21+8[4,4]+3[3]+14[4,5,5]+8+8+16+16</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:42 [会場]</small><span style="color:#000000"><b>旧き看守</b>：cf14+4d6</span></article>
+<article data-tab="会場" data-speaker="22" data-dice><small>23:42 [会場]</small><span style="color:#000000"><b>&lt;BCDice：旧き看守&gt;</b>：Yggdrasill : (CF14+4D6) → 計【 37 】 ： 14+18[6,5,4,3] (cr:1)+5[5] (cr:計1回)</span></article>
+<article data-tab="会場" data-speaker="19"><small>23:42 [会場]</small><span style="color:#000000"><b>旧き看守_2</b>：cf14+4d6</span></article>
+<article data-tab="会場" data-speaker="24" data-dice><small>23:42 [会場]</small><span style="color:#000000"><b>&lt;BCDice：旧き看守_2&gt;</b>：Yggdrasill : (CF14+4D6) → 計【 25 】 ： 14+13[4,4,4,1] (fa:1)-2[2]</span></article>
+<article data-tab="会場" data-speaker="19"><small>23:43 [会場]</small><span style="color:#000000"><b>旧き看守_2</b>：まぁせやろな</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:43 [会場]</small><span style="color:#000000"><b>ウイルス</b>：ダメロ</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:43 [会場]</small><span style="color:#000000"><b>猫</b>：タマちゃんもだわ</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:44 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：えっと、3d6+5+88？</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:44 [会場]</small><span style="color:#000000"><b>猫</b>：cf11+1d6</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:44 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (CF11+1D6) → 計【 13 】 ： 11+2[2]</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:44 [会場]</small><span style="color:#000000"><b>猫</b>：「あれ？　あ、ヤバ。これ火力強すぎたかも……み゛ゃーーーっ！」</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:44 [会場]</small><span style="color:#000000"><b>ウイルス</b>：4d6+2+1d6+8+20+20+16+16+16 強化【攻：４】が３つ、【攻：５】が２つ、おまけに自前の強化【攻：２】が１つ</span></article>
+<article data-tab="会場" data-speaker="7" data-dice><small>23:44 [会場]</small><span style="color:#000000"><b>&lt;BCDice：ウイルス&gt;</b>：Yggdrasill : (4D6+2+1D6+8+20+20+16+16+16) → 10[1,2,1,6]+2+5[5]+8+20+20+16+16+16 → 113</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:44 [会場]</small><span style="color:#000000"><b>ウルフ</b>：ガソリンスタンドがマイケルベイします＠</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:44 [会場]</small><span style="color:#000000"><b>ウルフ</b>：群衆やガソリンが燃料になってよく燃えます＠</span></article>
+<article data-tab="会場" data-speaker="12"><small>23:46 [会場]</small><span style="color:#000000"><b>旧き看守</b>：燃え尽きて灰になりました＠</span></article>
+<article data-tab="会場" data-speaker="19"><small>23:46 [会場]</small><span style="color:#000000"><b>旧き看守_2</b>：同じく灰になりました＠</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:46 [会場]</small><span style="color:#000000"><b>ウルフ</b>：――<br>――——<br>――————</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:47 [会場]</small><span style="color:#000000"><b>猫</b>：「……というアイデアで討伐するのはどうですかにゃ？」</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:47 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『それ俺さんも死んでるじゃねーか！！！！』</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:47 [見学]</small><span style="color:#000000"><b>はむぱん</b>：このマイケル・ベイ見るために3時間かかった…</span></article>
+<article data-tab="リモ" data-speaker="12"><small>23:47 [リモ]</small><span style="color:#000000"><b>旧き看守</b>：[HP現在値]変更[-110]＞[旧き看守 75&gt;-35] [旧き看守_2 80&gt;-30] </span></article>
+<article data-tab="会場" data-speaker="6"><small>23:48 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『やってらんねーよ、やめさせてもらうわ！』</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:48 [会場]</small><span style="color:#000000"><b>猫</b>：「……どうも、ありがとうございましたー！」</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:48 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『あ、ありがとうございました……』</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:49 [会場]</small><span style="color:#000000"><b>ウルフ</b>：とっぴんぱらりのぷう＠</span></article>
+<article data-tab="雑談" data-speaker="10"><small>23:49 [雑談]</small><span style="color:#000000"><b>チヒロ＠GM</b>：でもシャッターは無事だから戦闘フィールド以外は無事だから解として間違ってないという</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:50 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：それでは最後に漫才の会場ウケを判定しましょう</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:50 [会場]</small><span style="color:#000000"><b>猫</b>：まず復活B</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:50 [見学]</small><span style="color:#000000"><b>はむぱん</b>：討伐隊に志願しましょうね</span></article>
+<article data-tab="見学" data-speaker="5"><small>23:50 [見学]</small><span style="color:#000000"><b>見学少女</b>：NKT…</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:51 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：復活ドーゾ</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：[因子D現在値]変更[-4]＞[猫 12&gt;8] </span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：2d6</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:51 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (2D6) → 7[6,1] → 7</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：最大HP</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：さて、ra90</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：ra90</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:51 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (RA90) 暴走状態表(12) → 言語異常【AE使用時に偶奇判定。奇数の場合は消費だけ行いAE発動失敗。話術の判定結果が半減】</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：実質問題なし</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:51 [会場]</small><span style="color:#000000"><b>ウイルス</b>：HP16/PP17/暴走66%/11D/総消費27pp</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：HP7/PP12/暴走95%/12D/総消費72pp</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：12dは</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:51 [会場]</small><span style="color:#000000"><b>猫</b>：嘘です</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:52 [会場]</small><span style="color:#000000"><b>猫</b>：今即死復活したから8d</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:52 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：文句なしの生還ですね</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:53 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：ではウケについて、1d100+65で判定どうぞ</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:53 [会場]</small><span style="color:#000000"><b>猫</b>：1d100+65 クリアスコアやめろ</span></article>
+<article data-tab="会場" data-speaker="9" data-dice><small>23:53 [会場]</small><span style="color:#000000"><b>&lt;BCDice：猫&gt;</b>：Yggdrasill : (1D100+65) → 16[16]+65 → 81</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:53 [会場]</small><span style="color:#000000"><b>猫</b>：あんまりウケてねーじゃねーか！！！！！！</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:54 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：会場の8割のお客様に非常にウケたようだ<br>この数字なら舞台から再度声がかかるかもしれない！</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:54 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『俺さんあんな人前に出るのもうやだよ～……』＠舞台裏で愚痴</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:54 [会場]</small><span style="color:#000000"><b>猫</b>：「おお～よしよし。デスチャン頑張ったね～みんなウケてたよ～」</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:54 [会場]</small><span style="color:#000000"><b>猫</b>：「これはソーシャルよしよしだ。デスチャンばっちぃから」</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:54 [会場]</small><span style="color:#000000"><b>ウイルス</b>：『；；』＠</span></article>
+<article data-tab="見学" data-speaker="5"><small>23:54 [見学]</small><span style="color:#000000"><b>見学少女</b>：小笑い</span></article>
+<article data-tab="見学" data-speaker="5"><small>23:54 [見学]</small><span style="color:#000000"><b>見学少女</b>：わりとウケたのか</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:54 [見学]</small><span style="color:#000000"><b>はむぱん</b>：わーわーわー</span></article>
+<article data-tab="見学" data-speaker="11"><small>23:54 [見学]</small><span style="color:#000000"><b>あさづけ</b>：わーわー</span></article>
+<article data-tab="見学" data-speaker="3"><small>23:54 [見学]</small><span style="color:#000000"><b>T</b>：ウケる</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:55 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：オチもついたところでボス模擬漫才「もし猫ちゃんがお供を連れて看守を倒すなら」の幕を下ろしましょう<br>お疲れ様でした！</span></article>
+<article data-tab="会場" data-speaker="8"><small>23:55 [会場]</small><span style="color:#000000"><b>猫</b>：「お疲れさまでしたー！　ばいびーにゃん♥」</span></article>
+<article data-tab="会場" data-speaker="6"><small>23:55 [会場]</small><span style="color:#000000"><b>ウイルス</b>：「…………」　ぴゅーっと逃げ出す</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:55 [会場]</small><span style="color:#000000"><b>ウルフ</b>：「乙した乙したｗｗｗｗｗｗ」＠</span></article>
+<article data-tab="見学" data-speaker="5"><small>23:55 [見学]</small><span style="color:#000000"><b>見学少女</b>：ﾃﾞｽﾁｬﾝかわいいでちゅね～～～～～～～～</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:56 [見学]</small><span style="color:#000000"><b>はむぱん</b>：お疲れさまでした！！！！！！！！！！！！</span></article>
+<article data-tab="見学" data-speaker="5"><small>23:56 [見学]</small><span style="color:#000000"><b>見学少女</b>：お疲れ様でした</span></article>
+<article data-tab="見学" data-speaker="11"><small>23:56 [見学]</small><span style="color:#000000"><b>あさづけ</b>：お疲れさまでした～～</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:57 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：やっぱり看守は戦闘ガチ勢がいれば普通に封殺できる程度の性能では？？？</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:57 [会場]</small><span style="color:#000000"><b>ウルフ</b>：というわけで今回は確殺ラインに乗せた上でオルレで殺してみました<br>「ポストアクション時点で因子マイナス突っ込んでなければセーフ」の精神で前借して回避B１５とかしてくると思ってたんでぶっちゃけ拍子抜けだった</span></article>
+<article data-tab="見学" data-speaker="4"><small>23:57 [見学]</small><span style="color:#000000"><b>はむぱん</b>：なんだ倒せるじゃん、じゃあもっと性能盛っていいな～</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:58 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：GMが因子マイナスはやっちゃダメでしょ…<br>しかも継戦を考えると全ブッパもできない</span></article>
+<article data-tab="見学" data-speaker="5"><small>23:58 [見学]</small><span style="color:#000000"><b>見学少女</b>：ダメでしょ！！！！！</span></article>
+<article data-tab="見学" data-speaker="11"><small>23:58 [見学]</small><span style="color:#000000"><b>あさづけ</b>：やめとけやめとけ！！</span></article>
+<article data-tab="会場" data-speaker="10"><small>23:59 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：というわけでエールとB2という拍子抜けな吐き方でした<br>いや、普通の卓だと十二分に脅威なんですがね？？？</span></article>
+<article data-tab="会場" data-speaker="2"><small>23:59 [会場]</small><span style="color:#000000"><b>ウルフ</b>：回避ブースト３回避B１５エールってなると素のダイス含めてダイス２０個近くて、<br>それをオルレで仕留めないといけないから完全に運ゲなんだよな～って思いながら来ました</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:00 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：相手がブーストもコンセもしないなら、看守もブーストもコンセもしない<br>そういうルーチンって言ったでしょ！</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:00 [会場]</small><span style="color:#000000"><b>ウルフ</b>：因子前借しないならこれならたぶんワンチャンソロでもいけるな</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:00 [会場]</small><span style="color:#000000"><b>ウルフ</b>：命中の要求ラインガクッと下がるから、バステに頼らないことを念頭に置けばいろんな攻略法ありそう</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:00 [会場]</small><span style="color:#000000"><b>ウルフ</b>：でも防衛本能ごと増えるのはやめろ（やめろ）</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:01 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：ですね、バステに頼ったら防衛本能しますが、<br>自力を高めて殴る分には干渉手段少ないんですよ</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:02 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：そのままの性能で増えるのはヤバい、私は学んだ</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:02 [会場]</small><span style="color:#000000"><b>ウルフ</b>：SPEとカルマを個体間で共有にしてればまだ……<br>あと発動B使えるならやっぱ奇跡で良かったな</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:02 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：あとはHPをその場所のNPC依存にすると20~40に落ち着きます</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:02 [会場]</small><span style="color:#000000"><b>ウルフ</b>：なるほどね</span></article>
+<article data-tab="見学" data-speaker="4"><small>00:02 [見学]</small><span style="color:#000000"><b>はむぱん</b>：AEやPPやBの切り方が糞―糞糞ほど柔軟性があるわけじゃないからなぁ</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:03 [会場]</small><span style="color:#000000"><b>ウルフ</b>：個体間でHP共有するとかでも面白かったけどそうなると行動回数増えるのと何が違うの感もあるからなぁ</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:05 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：トループボスではないですしね</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:05 [会場]</small><span style="color:#000000"><b>ウルフ</b>：あと何気に危惧してたのが「いよいよとなった看守がカバーとかしやがったらどうしよう」っていうアレです</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:05 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：あぁ…</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:06 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：そうすれば片方生き残って復活Bとかいうクソみたいな展開もあったでしょうが<br><br>いやダメでしょ</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:06 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：しかもオルレだから護り切れないし</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:06 [会場]</small><span style="color:#000000"><b>ウルフ</b>：オルレが単体で火力がギリギリだとそのまま片方が無傷のまま残るので、１ＨＩＴ目で確殺できる威力にする必要があったんですよね</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:06 [会場]</small><span style="color:#000000"><b>ウルフ</b>：固定値計算ミスって微妙に過剰火力になってた（出目全部１で防御コンセ５しても余りが出る威力）けど、まぁいいや</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:08 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：まぁ多少の過剰火力はね？</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:08 [会場]</small><span style="color:#000000"><b>ウルフ</b>：そうか、オルレ2回以上撃って看守全体のＨＰを等速で削っていく作戦だと看守がカバーするだけで計画狂うのか</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:08 [会場]</small><span style="color:#000000"><b>ウルフ</b>：危なかった……やはり単発バ火力でエクスプロージョンして終わらせるしかない</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:09 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：ダメージの偏りからの復活、復活と回復Bし続ける肉盾<br><br>ダメでしょ（確信）</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:09 [会場]</small><span style="color:#000000"><b>ウルフ</b>：漫才のオチ、ゲルハムト呼んでくるとかにすれば良かった</span></article>
+<article data-tab="会場" data-speaker="4"><small>00:10 [会場]</small><span style="color:#000000"><b>はむぱん</b>：この後別の地区で増えてた看守3匹目がやってきたらどうなるんです？</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:10 [会場]</small><span style="color:#000000"><b>ウルフ</b>：コンテの効果がこのラウンドで切れるんだよな</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:11 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：それはもう3匹目と殴り合うしかないなぁ</span></article>
+<article data-tab="会場" data-speaker="4"><small>00:12 [会場]</small><span style="color:#000000"><b>はむぱん</b>：討伐隊の人凄いな…</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:12 [会場]</small><span style="color:#000000"><b>ウルフ</b>：今回漫才の中のお話だからガソリンスタンドごとマイケル・ベイしたら爆発オチで勝てたけど実際の看守ga</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:12 [会場]</small><span style="color:#000000"><b>ウルフ</b>：が爆発炎上程度で死ぬ気がしない</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:12 [会場]</small><span style="color:#000000"><b>ウルフ</b>：完全に「やったか！」のパターンな気がする</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:12 [会場]</small><span style="color:#000000"><b>ウルフ</b>：あー！！！</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:13 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：本家本元ならこの程度で死なないでしょうが、<br>ユグドラ看守は死にます　多分</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:13 [会場]</small><span style="color:#000000"><b>ウルフ</b>：ニザヴェリールに突っ込ませれば良かった！！！！！（良くない）</span></article>
+<article data-tab="会場" data-speaker="4"><small>00:14 [会場]</small><span style="color:#000000"><b>はむぱん</b>：2回目のその後、ほんとに終息したんですか？</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:14 [会場]</small><span style="color:#000000"><b>ウルフ</b>：炉心融解させるかニザヴェリルごと吹き飛ばしてデスチャンから「ダメだろ！」ってツッコミもらうか</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:14 [会場]</small><span style="color:#000000"><b>ウルフ</b>：ソールを信じろ</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:15 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：各地に解き放たれた看守の被害は終息しました（看守が全滅したとは言ってない）</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:15 [会場]</small><span style="color:#000000"><b>ウルフ</b>：……全滅してないの！？</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:16 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：そもそもどこから湧いて出たのか現政権が把握していない可能性が…</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:16 [会場]</small><span style="color:#000000"><b>ウルフ</b>：マジでスヴァルトとかルーンが囲ってる可能性あるなこれ……</span></article>
+<article data-tab="会場" data-speaker="4"><small>00:17 [会場]</small><span style="color:#000000"><b>はむぱん</b>：まぁ島が全滅してもヤハウェあるから世界は滅びないって思ったけど、空港でオートヤハウエ免除されてる飛行士とかが看守化したら外に出ていくんだよな…</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:17 [会場]</small><span style="color:#000000"><b>ウルフ</b>：アポカリプス発動して島ごと吹き飛んでくれるだろう……たぶん</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:18 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：元ネタからして利益（エサ）で誘導できる存在ですし、敵味方識別（設立時の職員）はしているので、<br>島の外が管理している　あるいはしていた存在　ではあります</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:19 [会場]</small><span style="color:#000000"><b>ウルフ</b>：とりあえずありがとうございました！！！！<br>こんなソリティア付き合ってもらってありがとうございます！！！</span></article>
+<article data-tab="会場" data-speaker="2"><small>00:19 [会場]</small><span style="color:#000000"><b>ウルフ</b>：久々に良い頭の体操になりました！！！！</span></article>
+<article data-tab="会場" data-speaker="10"><small>00:20 [会場]</small><span style="color:#000000"><b>チヒロ＠GM</b>：こちらこそユドナリリイのいい練習でした！</span></article>
+</main><script>
+const people=[...document.querySelectorAll('[data-person]')],channels=[...document.querySelectorAll('[data-channel]')],entries=[...document.querySelectorAll('article')];
+function update(){const p=new Set(people.filter(x=>x.checked).map(x=>x.dataset.person)),c=new Set(channels.filter(x=>x.checked).map(x=>x.dataset.channel));entries.forEach(x=>x.hidden=!p.has(x.hasAttribute("data-dice") ? "bcdice" : x.dataset.speaker)||!c.has(x.dataset.tab));}
+document.addEventListener('change',update);document.querySelector('#all').onclick=()=>{people.forEach(x=>x.checked=true);update()};document.querySelector('#none').onclick=()=>{people.forEach(x=>x.checked=false);update()};
+</script></body></html>
