@@ -1,8 +1,8 @@
 ﻿HTML files: 1601
 References: 1179
-Broken distinct: 7
+Broken distinct: 0
 Log HTML candidates: 1139
-Review candidates: 881
+Review candidates: 877
 Read errors: 2
 Entry points: freshmeeting/index.html, RIPfreshmeeting/index.html
 No HTML modified.
