@@ -1,7 +1,7 @@
 ﻿scenario,html_count,has_incoming,has_outside_incoming,reachable,no_outside_incoming,not_reachable
-CoC,5,0,0,0,5,5
-CoC/201706ThaDayF99,6,0,0,0,6,6
-CoC/201803ウィンドナイツロットの怪,2,0,0,0,2,2
+CoC,1,1,1,1,0,0
+CoC/201706ThaDayF99,6,6,6,6,0,0
+CoC/201803ウィンドナイツロットの怪,2,2,2,2,0,0
 CoC/202010trapeze,4,4,4,4,0,0
 CoC/202012vibrio,3,3,3,3,0,0
 CoC/202105katasiro,10,10,10,10,0,0
@@ -9,15 +9,16 @@ CoC/202110twopavilions,4,4,4,4,0,0
 CoC/202112Juvenile,8,8,8,8,0,0
 CoC/202203meimei,1,1,1,1,0,0
 CoC/202312hisago,3,3,3,3,0,0
+CoC/monokuro,4,4,4,4,0,0
 CoC/pro,1,1,1,1,0,0
 CoC/tenten,2,2,2,2,0,0
 CoC/umikare,3,3,3,3,0,0
-CoC/『印骰子奴』（超せめぇ！！） - コピー,6,0,0,0,6,6
-CoC/ある学校の階段の怪談（うるさいのはNG） - コピー,4,0,0,0,4,4
-CoC/これを証明せよ（その証明は誰がために） - コピー,8,0,0,0,8,8
-CoC/まんだんかばら（受け継がれ過ぎたメモ） - コピー,9,0,0,0,9,9
-CoC/名探偵黒猫と大怪盗キャッツ（名？迷？怪盗） - コピー,70,0,0,0,70,70
-CoC/魔弾天翔（世界を救う不可能殺人） - コピー,18,0,0,0,18,18
+CoC/『印骰子奴』（超せめぇ！！） - コピー,6,6,6,6,0,0
+CoC/ある学校の階段の怪談（うるさいのはNG） - コピー,4,4,4,4,0,0
+CoC/これを証明せよ（その証明は誰がために） - コピー,8,8,8,8,0,0
+CoC/まんだんかばら（受け継がれ過ぎたメモ） - コピー,9,9,9,9,0,0
+CoC/名探偵黒猫と大怪盗キャッツ（名？迷？怪盗） - コピー,70,70,70,70,0,0
+CoC/魔弾天翔（世界を救う不可能殺人） - コピー,18,18,18,18,0,0
 YGGDRASIL/BOSS/2020+04【裂空の訪問者】,32,32,32,32,0,0
 YGGDRASIL/BOSS/202303mutria,1,1,1,1,0,0
 YGGDRASIL/BOSS/202401happynewvishnal,3,3,3,3,0,0
@@ -26,8 +27,8 @@ YGGDRASIL/BOSS/episodedelta,16,16,16,16,0,0
 YGGDRASIL/BOSS/gold,12,12,12,12,0,0
 YGGDRASIL/BOSS/shadow3,23,23,23,23,0,0
 YGGDRASIL/BOSS/ボスバトル【“Ｓ”】,2,2,2,2,0,0
-YGGDRASIL/CAMPAIN/201707Summerdays,5,0,0,0,5,5
-YGGDRASIL/CAMPAIN/201709SailingDay,8,0,0,0,8,8
+YGGDRASIL/CAMPAIN/201707Summerdays,5,5,5,5,0,0
+YGGDRASIL/CAMPAIN/201709SailingDay,8,8,8,8,0,0
 YGGDRASIL/CAMPAIN/yggranger,33,33,33,33,0,0
 YGGDRASIL/MOGI,14,14,14,14,0,0
 YGGDRASIL/MOGI/180904カーチェイス模擬,5,5,5,5,0,0
@@ -143,6 +144,6 @@ YGGDRASIL/TRAILER/【ポケダンＴＲＰＧ】v0.14,36,35,0,0,36,36
 YGGDRASIL/TRAILER/【我らはカゲ３人組】,23,0,0,0,23,23
 YGGDRASIL/TRAILER/【金ぴか】,12,0,0,0,12,12
 YGGDRASIL/TRAILER/トレーラー【+無惨凶爪+】+,15,14,0,0,15,15
-YGGDRASIL/TUTORIAL,2,0,0,0,2,2
-YGGDRASIL/TUTORIAL/オセロットのブリーフィングテープ_v1.0,16,15,0,0,16,16
+YGGDRASIL/TUTORIAL,2,2,2,2,0,0
+YGGDRASIL/TUTORIAL/オセロットのブリーフィングテープ_v1.0,16,16,9,16,7,0
 YGGDRASIL/novel/Pot_Calculation,1,0,0,0,1,1
